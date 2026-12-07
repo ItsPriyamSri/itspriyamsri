@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=header&color=0:0D1117,45:1F6FEB,100:38BDF8" width="100%" />
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=35&color=58A6FF&center=true&vCenter=true&width=720&height=70&duration=3500&pause=600&lines=Hi+There!+👋;I'm+Priyam+Srivastava;Full-Stack+·+Mobile+·+AI+Engineer" alt="Hi, I'm Priyam Srivastava" />
+  <img src="./assets/typing-header.svg" alt="Hi, I'm Priyam Srivastava" />
 </h1>
 
 <h3 align="center">🚀 Full-Stack Developer | 📱 Mobile Apps | 🤖 AI Engineer · Fellow @ Lucknow AI Labs</h3>
@@ -291,7 +291,7 @@ Led a 4-member team. Aggregates 1,000+ learning resources behind one search and 
 
 <img src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif" width="400">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=25&color=38BDF8&center=true&vCenter=true&width=600&height=60&duration=3500&pause=600&lines=Thanks+for+visiting!+🚀;Let's+build+something+amazing!+💻" alt="Thanks for visiting">
+<img src="./assets/typing-footer.svg" alt="Thanks for visiting">
 
 <sub>Open to SWE / AI internships & full-time roles · ⭐ Star repos you find useful</sub>
 
