@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="About Priyam Srivastava">
+<title>About Priyam Srivastava</title>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="44" y1="160" x2="350" y2="310"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#1F6FEB"/></linearGradient></defs>
+<style>text{font-family:"JetBrains Mono","SF Mono",Menlo,Consolas,"Liberation Mono",monospace;font-size:15px;fill:#C9D1D9}.k{fill:#58A6FF;font-weight:700}.d{fill:#8B949E}.h{fill:#38BDF8;font-weight:700}.a{font-size:22px;fill:url(#g);font-weight:700}.c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+<rect x=".5" y=".5" width="999" height="519" rx="12" fill="#0D1117" stroke="#30363D"/>
+<path d="M1 12a11 11 0 0 1 11-11h976a11 11 0 0 1 11 11v24H1z" fill="#161B22"/>
+<circle cx="24" cy="19" r="6" fill="#FF5F56"/><circle cx="44" cy="19" r="6" fill="#FFBD2E"/><circle cx="64" cy="19" r="6" fill="#27C93F"/>
+<text x="500.0" y="24" text-anchor="middle" class="d" style="font-size:13px">priyam@lucknow: ~</text>
+<text x="30" y="70"><tspan class="h">priyam@lucknow</tspan><tspan class="d"> ~ $ </tspan>neofetch</text>
+<rect x="44" y="160" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="62" y="160" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="80" y="160" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="98" y="160" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="116" y="160" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="134" y="160" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="242" y="160" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="260" y="160" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="278" y="160" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="296" y="160" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="314" y="160" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="332" y="160" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="44" y="190" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="62" y="190" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="134" y="190" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="152" y="190" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="224" y="190" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="242" y="190" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="44" y="220" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="62" y="220" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="80" y="220" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="98" y="220" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="116" y="220" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="134" y="220" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="242" y="220" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="260" y="220" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="278" y="220" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="296" y="220" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="314" y="220" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="44" y="250" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="62" y="250" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="314" y="250" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="332" y="250" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="44" y="280" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="62" y="280" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="224" y="280" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="242" y="280" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="260" y="280" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="278" y="280" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="296" y="280" width="16" height="26" rx="3" fill="url(#g)"/>
+<rect x="314" y="280" width="16" height="26" rx="3" fill="url(#g)"/>
+<text x="44" y="370" class="d" style="font-size:13px">Lucknow, India · itspriyamsri.xyz</text>
+<text x="380" y="108"><tspan class="h">priyam</tspan><tspan class="d">@</tspan><tspan class="h">srivastava</tspan></text>
+<text x="380" y="128" class="d">─────────────────</text>
+<text x="380" y="156" class="k">Role</text><text x="500" y="156">Full-Stack · Mobile · AI Engineer</text>
+<text x="380" y="181" class="k">Now</text><text x="500" y="181">Fellow @ Lucknow AI Labs (Loki LLM, Live Events)</text>
+<text x="380" y="206" class="k">Before</text><text x="500" y="206">AI Intern @ GETI · Lead, GDG on Campus SRMCEM</text>
+<text x="380" y="231" class="k">Education</text><text x="500" y="231">B.Tech CSE @ SRMCEM (AKTU), class of 2027</text>
+<text x="380" y="256" class="k">Languages</text><text x="500" y="256">TypeScript, JavaScript, Python, C++, C, Dart, SQL</text>
+<text x="380" y="281" class="k">Web</text><text x="500" y="281">React, Next.js, Node.js, Express, FastAPI, Prisma</text>
+<text x="380" y="306" class="k">Mobile</text><text x="500" y="306">Flutter, Riverpod, React Native, ML Kit, C++ (JNI)</text>
+<text x="380" y="331" class="k">On-device</text><text x="500" y="331">llama.cpp, GGUF, ONNX Runtime, Ollama</text>
+<text x="380" y="356" class="k">AI</text><text x="500" y="356">RAG, MCP &amp; tool calling, LLM-as-judge, Whisper/TTS</text>
+<text x="380" y="381" class="k">Data</text><text x="500" y="381">PostgreSQL, MongoDB, Firebase, ObjectBox, Redis</text>
+<text x="380" y="406" class="k">Wins</text><text x="500" y="406">2nd Avinya 2K26 · 3rd HackCBS 8.0 · Top 105 GSC</text>
+<text x="380" y="431" class="k">Shell</text><text x="500" y="431">Fedora Linux, daily driver · lives in the terminal</text>
+<rect x="380" y="447" width="30" height="17" rx="2" fill="#0D1117" stroke="#30363D"/><rect x="412" y="447" width="30" height="17" rx="2" fill="#1F6FEB" stroke="#30363D"/><rect x="444" y="447" width="30" height="17" rx="2" fill="#2F81F7" stroke="#30363D"/><rect x="476" y="447" width="30" height="17" rx="2" fill="#38BDF8" stroke="#30363D"/><rect x="508" y="447" width="30" height="17" rx="2" fill="#58A6FF" stroke="#30363D"/><rect x="540" y="447" width="30" height="17" rx="2" fill="#79C0FF" stroke="#30363D"/><rect x="572" y="447" width="30" height="17" rx="2" fill="#A5D6FF" stroke="#30363D"/><rect x="604" y="447" width="30" height="17" rx="2" fill="#C9D1D9" stroke="#30363D"/>
+<text x="30" y="496"><tspan class="h">priyam@lucknow</tspan><tspan class="d"> ~ $ </tspan><tspan class="c" fill="#38BDF8">█</tspan></text>
+</svg>
